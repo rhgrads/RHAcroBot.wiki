@@ -16,3 +16,5 @@ Adding AcroBot to an existing GROUP chat:
 6. Once the bot shows up in the search results tap on it.
 7. Tap the 'Just add to group' radio button and press 'Add'.
 8. The Red Hat Acro Bot will have now been added to the group.
+
+Once you have installed AcroBot, [click here ](https://github.com/rhgrads/RHAcroBot/wiki/How-to-use-AcroBot) to find out how to use AcroBot.
