@@ -1,0 +1,18 @@
+To install RH AcroBot please follow the following instructions which follow on from this sentence:
+
+Creating an individual cat with AcroBot:
+1. Open Telegram.
+2. Press 'search' and type 'RHAcroBot'.
+3. The bot should have appeared in the search list. Tap on the bot to start a new chat.
+4. A new chat window will have opened, at the bottom of the page tap 'start'.
+5. The Red Hat Acro Bot is now installed.
+
+Adding AcroBot to an existing GROUP chat:
+1. Open Telegram.
+2. In your 'Chats' menu, tap on the chat you would like to add the bot to.
+3. Tap on the name of the chat at the top of the screen.
+4. Tap the 'add user' button.
+5. Use the 'search' box to search for 'RHAcroBot'.
+6. Once the bot shows up in the search results tap on it.
+7. Tap the 'Just add to group' radio button and press 'Add'.
+8. The Red Hat Acro Bot will have now been added to the group.
