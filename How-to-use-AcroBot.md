@@ -1,6 +1,6 @@
 Once you have added AcroBot to your chat, please follow the below instructions to use it.
 
-If you need to install AcroBot, please go to click here for instructions.
+If you need to install AcroBot, please go to [Install RHAcroBot](https://github.com/rhgrads/RHAcroBot/wiki/Installation) for instructions.
 
 To use AcroBot:
 1. Tap the chat you would like to ask AcroBot for help in.
