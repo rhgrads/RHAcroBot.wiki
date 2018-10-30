@@ -1,0 +1,1 @@
+If you have any problems with the bot, please create an issue on this GitHub page.
