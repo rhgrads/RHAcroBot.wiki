@@ -17,4 +17,9 @@ Adding AcroBot to an existing GROUP chat:
 7. Tap the 'Just add to group' radio button and press 'Add'.
 8. The Red Hat Acro Bot will have now been added to the group.
 
+To remove AcroBot from a group:
+1. Open the chat you would like to remove AcroBot from.
+2. Tap on the title of the group at the top of the page.
+3. Hold down 'RHAcroBot' and press 'Remove from group'.
+
 Once you have installed AcroBot, [click here ](https://github.com/rhgrads/RHAcroBot/wiki/How-to-use-AcroBot) to find out how to use AcroBot.
